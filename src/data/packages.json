@@ -1,0 +1,45 @@
+[
+  {
+    "id": "paket-harian",
+    "name": "Paket Harian",
+    "price": 45000,
+    "description": "Cocok untuk Anda yang ingin mencoba menu sehat kami tanpa komitmen jangka panjang.",
+    "features": [
+      "1x Makan Siang / Malam",
+      "Tanpa MSG",
+      "Kalori terkontrol (400 - 500 kcal)",
+      "Free Delivery (Max 5km)"
+    ],
+    "isPopular": false,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "paket-mingguan",
+    "name": "Paket Mingguan",
+    "price": 280000,
+    "description": "Pilihan favorit untuk menjaga pola makan sehat rutin selama hari kerja.",
+    "features": [
+      "5 Hari Berlangganan (Senin-Jumat)",
+      "Pilihan 1x atau 2x makan per hari",
+      "Konsultasi menu dasar",
+      "Variasi menu nusantara & western"
+    ],
+    "isPopular": true,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "paket-diet",
+    "name": "Paket Diet Khusus",
+    "price": 850000,
+    "description": "Dirancang khusus oleh nutritionist untuk mencapai goal berat badan ideal Anda.",
+    "features": [
+      "14 Hari Berlangganan",
+      "Custom Macro & Kalori",
+      "Free Konsultasi Nutritionist",
+      "Laporan Progress Mingguan",
+      "Snack sehat setiap hari"
+    ],
+    "isPopular": false,
+    "image": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+  }
+]

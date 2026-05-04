@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Amalia",
+    "role": "Pekerja Kantoran",
+    "comment": "Sangat membantu buat saya yang sibuk kerja dan nggak sempat masak. Makanannya selalu fresh dan rasanya enak, nggak hambar sama sekali!",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "name": "Budi Santoso",
+    "role": "Fitness Enthusiast",
+    "comment": "Pesan paket diet khusus untuk cutting, target kalori pas banget. Makronutrisi dihitung dengan jelas. Sangat direkomendasikan!",
+    "rating": 5
+  },
+  {
+    "id": 3,
+    "name": "Rina Wijaya",
+    "role": "Ibu Rumah Tangga",
+    "comment": "Suka banget sama variasi menunya. Anak-anak juga suka. Pelayanan ownernya ramah banget dan pengiriman selalu on time sebelum jam makan siang.",
+    "rating": 4
+  }
+]
