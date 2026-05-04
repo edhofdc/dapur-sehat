@@ -10,7 +10,7 @@ export function About() {
           <div className="relative">
             <div className="grid grid-cols-2 gap-4">
               <img 
-                src="https://images.unsplash.com/photo-1498837167922-41c46b66c0ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
                 alt="Fresh ingredients" 
                 className="w-full h-48 md:h-64 object-cover rounded-2xl shadow-sm rounded-tr-none"
               />
